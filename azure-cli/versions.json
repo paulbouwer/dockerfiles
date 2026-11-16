@@ -1,5 +1,5 @@
 {
-  "azurecli": "2.92.0",
+  "azurecli": "2.93.0",
   "kubectl": "1.37.2",
   "helm": "3.22.1",
   "azbrowse": "2.1.1148"
